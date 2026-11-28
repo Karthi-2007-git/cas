@@ -1,0 +1,15 @@
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+runs/
+data/
+research_outputs/
+demo_web/
+/run_demo_windows.bat
+/references/
+/paper/
+*.pt
+*.pth
