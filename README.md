@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Subject-level leukemia classification
 
 This project provides a reproducible starting point for C-NMC 2019 B-ALL
